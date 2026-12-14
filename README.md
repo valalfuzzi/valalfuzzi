@@ -1,12 +1,26 @@
-# I'm Val 👓
+<!-- Built by scripts/build.py from README.template.md. Edit the template, not README.md. -->
 
----
+<h1 align="center">Valeria Alfuzzi</h1>
 
-**I work at [Nerd Heart](https://www.nerdheart.net)** — a tech copilot for companies: Notion, AI & automation.
+<p align="center">Tech copilot at <a href="https://www.nerdheart.net">Nerd Heart</a> · Notion, AI &amp; automation</p>
+
+<p align="center">
+  <img src="assets/galaxy.svg" alt="Repo galaxy: each star is one of my repositories" width="100%">
+</p>
+
+<p align="center">**1** public repository, **0** stars, **691** contributions in the last year, a longest streak of **10** days and **1** follower.</p>
 
 I help teams choose, build and actually use the tools they already pay for — mostly the boring ops stuff nobody wants to touch. Self-taught, no degree, remote from Bogotá 🇨🇴. Sometimes, I write on [Substack](https://valatnerdheart.substack.com).
 
----
+## Brightest stars
+
+<a href="https://github.com/valalfuzzi?tab=repositories">
+  <img src="assets/projects.svg" alt="My public projects" width="100%">
+</a>
+
+## Elements
+
+<img src="assets/stack.svg" alt="Language stack across my repositories" width="100%">
 
 ## Currently
 
@@ -14,9 +28,15 @@ I help teams choose, build and actually use the tools they already pay for — m
 - Writing about what breaks, what sticks, and what I'd do differently
 - Personal projects (WIP) to read more, spend less, and get my brain to shut up (lol)
 
----
+## Transmission
 
-[Nerd Heart](https://www.nerdheart.net) · [My website](https://www.valeriaalfuzzi.com) · [LinkedIn](https://www.linkedin.com/in/valeriaalfuzzi/)
+<p align="center">
+  <a href="https://github.com/valalfuzzi"><img src="assets/link-github.svg" alt="GitHub: @valalfuzzi" height="46"></a>
+  <a href="https://www.valeriaalfuzzi.com"><img src="assets/link-web.svg" alt="Website: valeriaalfuzzi.com" height="46"></a>
+  <a href="https://www.nerdheart.net"><img src="assets/link-heart.svg" alt="Nerd Heart: nerdheart.net" height="46"></a>
+  <a href="https://valatnerdheart.substack.com"><img src="assets/link-mail.svg" alt="Substack: Val at Nerd Heart" height="46"></a>
+  <a href="https://www.linkedin.com/in/valeriaalfuzzi/"><img src="assets/link-in.svg" alt="LinkedIn: valeriaalfuzzi" height="46"></a>
+</p>
 
 <details>
 <summary><b>🇪🇸 En español</b></summary>
@@ -34,3 +54,5 @@ Ayudo a equipos a elegir, implementar y de verdad usar las herramientas que ya p
 - Proyectos personales (WIP) para leer más, gastar menos y lograr que mi cabeza se calle (lol)
 
 </details>
+
+<p align="center"><sub>The cards above redraw themselves every day from my GitHub data.</sub></p>
