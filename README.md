@@ -8,7 +8,7 @@
   <img src="assets/galaxy.svg" alt="Repo galaxy: each star is one of my repositories" width="100%">
 </p>
 
-<p align="center">**1** public repository, **0** stars, **691** contributions in the last year, a longest streak of **10** days and **1** follower.</p>
+<p align="center">**1** public repository, **0** stars, **693** contributions in the last year, a longest streak of **11** days and **1** follower.</p>
 
 I help teams choose, build and actually use the tools they already pay for — mostly the boring ops stuff nobody wants to touch. Self-taught, no degree, remote from Bogotá 🇨🇴. Sometimes, I write on [Substack](https://valatnerdheart.substack.com).
 
