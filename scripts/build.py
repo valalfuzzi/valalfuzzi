@@ -258,20 +258,42 @@ def galaxy(s: dict) -> str:
             dots.append(f'<circle cx="{X:.1f}" cy="{Y:.1f}" r="{rng.uniform(.6, 1.9):.1f}" '
                         f'fill="{lang["color"]}" opacity="{rng.uniform(.35, .95):.2f}"{cls}{delay}/>')
 
-    # Repositories: a bright star on the arm of their main language.
-    labels = []
-    lang_arm = {l["name"]: i for i, l in enumerate(arms)}
-    for k, repo in enumerate(s["repos"][:8]):
+    # Repositories: bright stars spread evenly around the galaxy, haloed in the
+    # color of their main language. Labels stay inside the card and never overlap.
+    labels, boxes = [], []
+    shown = s["repos"][:8]
+    for k, repo in enumerate(shown):
         edges = repo["languages"]["edges"]
-        arm = lang_arm.get(edges[0]["node"]["name"], 0) if edges else k % len(arms)
-        px, py, _ = spiral(arm, 8.6 + 1.2 * k)
-        X, Y = project(px, py)
+        tint = (edges[0]["node"]["color"] if edges else None) or FALLBACK_COLOR
+        a = -math.pi / 2 + 0.35 + 2 * math.pi * k / len(shown)
+        X, Y = project((150 + 45 * (k % 2)) * math.cos(a), (150 + 45 * (k % 2)) * math.sin(a))
         size = 2.6 + 1.6 * math.log2(1 + repo["stargazerCount"])
-        anchor, dx = ("end", -9) if X > 700 else ("start", 9)
+        text_w = (len(repo["name"]) + len(str(repo["stargazerCount"])) + 3) * 6.8
+        gap = size + 6
+        base = min(max(Y + 3.5, 24), h - 24)
+
+        def spot(side: str, ly: float) -> tuple:
+            x1 = X + gap if side == "start" else X - gap - text_w
+            return side, x1, ly
+
+        def clash(x1: float, ly: float) -> float:
+            if x1 < 12 or x1 + text_w > w - 12 or ly < 20 or ly > h - 20:
+                return 1e9
+            return sum(max(0.0, min(x1 + text_w, b2) - max(x1, b1)) * max(0.0, 16 - abs(ly - by))
+                       for b1, b2, by in boxes)
+
+        # Try the natural side first, then the other side, then nudge up and down
+        # in small steps; keep the first free spot (or the least crowded one).
+        first = "start" if X + gap + text_w < w - 12 else "end"
+        other = "end" if first == "start" else "start"
+        tries = [spot(sd, base + d) for d in (0, 16, -16, 32, -32, 48, -48) for sd in (first, other)]
+        anchor, x1, ly = min(tries, key=lambda t: (clash(t[1], t[2]) > 0, clash(t[1], t[2]), abs(t[2] - base)))
+        boxes.append((x1, x1 + text_w, ly))
+        tx = x1 if anchor == "start" else x1 + text_w
         labels.append(
-            f'<circle cx="{X:.1f}" cy="{Y:.1f}" r="{size + 5:.1f}" fill="#fff" opacity=".12"/>'
+            f'<circle cx="{X:.1f}" cy="{Y:.1f}" r="{size + 5:.1f}" fill="{tint}" opacity=".35"/>'
             f'<circle cx="{X:.1f}" cy="{Y:.1f}" r="{size:.1f}" fill="#fff"/>'
-            f'<text x="{X + dx:.1f}" y="{Y + 3.5:.1f}" text-anchor="{anchor}" class="t" '
+            f'<text x="{tx:.1f}" y="{ly:.1f}" text-anchor="{anchor}" class="t" '
             f'font-size="11" font-weight="700" fill="#f4f5ff">{x(repo["name"])} '
             f'<tspan fill="#a5b4fc">★ {repo["stargazerCount"]}</tspan></text>')
 
@@ -303,7 +325,7 @@ def galaxy(s: dict) -> str:
   <text x="32" y="46" class="m" font-size="10" font-weight="700" letter-spacing="2.5" fill="#8b8cff">REPO GALAXY</text>
   <text x="32" y="80" class="t" font-size="26" font-weight="800" fill="#ffffff">@{USER}</text>
   <text x="32" y="104" class="t" font-size="12" font-weight="700" fill="#a5b4fc">{plural(s["stars"], "star")} · {plural(len(s["repos"]), "repository").replace("repositorys", "repositories")}</text>
-  <text x="32" y="124" class="t" font-size="11" fill="#c9cdf5">Each star is a repository, sized by its stars.</text>
+  <text x="32" y="124" class="t" font-size="11" fill="#c9cdf5">Each bright star is a repository, sized by its stars.</text>
   <text x="32" y="184" class="m" font-size="9" font-weight="700" letter-spacing="2.5" fill="#8b8cff">ARMS</text>
   {"".join(legend)}
   {footer(w, h)}"""
@@ -444,12 +466,13 @@ def pill(key: str, label: str, value: str) -> str:
 # ---------------------------------------------------------------- readme
 
 def stats_line(s: dict) -> str:
+    # HTML tags: the template puts this inside a <p>, where Markdown isn't parsed.
     repos = len(s["repos"])
-    return (f"**{repos}** public {'repository' if repos == 1 else 'repositories'}, "
-            f"**{s['stars']}** {'star' if s['stars'] == 1 else 'stars'}, "
-            f"**{s['contributions']}** contributions in the last year, "
-            f"a longest streak of **{s['streak']}** {'day' if s['streak'] == 1 else 'days'} "
-            f"and **{s['followers']}** {'follower' if s['followers'] == 1 else 'followers'}.")
+    return (f"<b>{repos}</b> public {'repository' if repos == 1 else 'repositories'}, "
+            f"<b>{s['stars']}</b> {'star' if s['stars'] == 1 else 'stars'}, "
+            f"<b>{s['contributions']}</b> contributions in the last year, "
+            f"a longest streak of <b>{s['streak']}</b> {'day' if s['streak'] == 1 else 'days'} "
+            f"and <b>{s['followers']}</b> {'follower' if s['followers'] == 1 else 'followers'}.")
 
 
 def links_html() -> str:
