@@ -5,7 +5,7 @@
 <p align="center">Tech copilot at <a href="https://www.nerdheart.net">Nerd Heart</a> · Notion, AI &amp; automation</p>
 
 <p align="center">
-  <img src="assets/galaxy.svg" alt="Repo galaxy: each star is one of my repositories" width="100%">
+  <img src="assets/galaxy.svg" alt="A galaxy where each bright star is one of my repositories" width="100%">
 </p>
 
 <p align="center">{{STATS}}</p>
