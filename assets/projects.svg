@@ -12,43 +12,43 @@
   <rect x="5.0" y="5" width="406.0" height="138" fill="#37314F"/><rect x="1.0" y="1" width="404.0" height="136" fill="#1D1A2B" stroke="#14110F" stroke-width="2"/>
   <rect x="2.0" y="2" width="402.0" height="28" fill="#4B4370"/>
   <rect x="1.0" y="30" width="404.0" height="2" fill="#14110F"/>
-  <text x="18.0" y="22" class="m" font-size="20" fill="#F4F1EA">menos-suscripciones</text>
-  <text x="18.0" y="54" class="m" font-size="17" fill="#F4F1EA">Claude reviews what your card charges,</text><text x="18.0" y="71" class="m" font-size="17" fill="#F4F1EA">tells you what to cancel, and finds free</text><text x="18.0" y="88" class="m" font-size="17" fill="#F4F1EA">alternatives. EN/ES</text>
-  <circle cx="360.0" cy="72" r="22" fill="none" stroke="#38334C" stroke-width="7"/><circle cx="360.0" cy="72" r="22" fill="none" stroke="#7FA68A" stroke-width="7" stroke-dasharray="117.22 138.23" stroke-dashoffset="-0.00" transform="rotate(-90 360.0 72)"/><circle cx="360.0" cy="72" r="22" fill="none" stroke="#D79DB0" stroke-width="7" stroke-dasharray="15.01 138.23" stroke-dashoffset="-117.22" transform="rotate(-90 360.0 72)"/><circle cx="360.0" cy="72" r="22" fill="none" stroke="#93B4CC" stroke-width="7" stroke-dasharray="6.00 138.23" stroke-dashoffset="-132.23" transform="rotate(-90 360.0 72)"/><text x="360.0" y="77" text-anchor="middle" class="m" font-size="16" fill="#F4F1EA">85%</text>
-  <text x="18.0" y="125" class="m" font-size="16" fill="#BDB7CB">updated 3d ago</text>
+  <text x="18.0" y="22" class="m" font-size="20" fill="#F4F1EA">pinterest-board-rss</text>
+  <text x="18.0" y="54" class="m" font-size="17" fill="#F4F1EA">Read any public Pinterest board without an</text><text x="18.0" y="71" class="m" font-size="17" fill="#F4F1EA">API token: list its latest pins via RSS,</text><text x="18.0" y="88" class="m" font-size="17" fill="#F4F1EA">download the images and see them on one…</text>
+  <circle cx="360.0" cy="72" r="22" fill="none" stroke="#38334C" stroke-width="7"/><circle cx="360.0" cy="72" r="22" fill="none" stroke="#7FA68A" stroke-width="7" stroke-dasharray="138.23 138.23" stroke-dashoffset="-0.00" transform="rotate(-90 360.0 72)"/><text x="360.0" y="77" text-anchor="middle" class="m" font-size="16" fill="#F4F1EA">100%</text>
+  <text x="18.0" y="125" class="m" font-size="16" fill="#BDB7CB">★ 1   updated 4d ago</text>
   <rect x="433.0" y="5" width="406.0" height="138" fill="#37314F"/><rect x="429.0" y="1" width="404.0" height="136" fill="#1D1A2B" stroke="#14110F" stroke-width="2"/>
   <rect x="430.0" y="2" width="402.0" height="28" fill="#4B4370"/>
   <rect x="429.0" y="30" width="404.0" height="2" fill="#14110F"/>
-  <text x="446.0" y="22" class="m" font-size="20" fill="#F4F1EA">pinterest-board-rss</text>
-  <text x="446.0" y="54" class="m" font-size="17" fill="#F4F1EA">Read any public Pinterest board without an</text><text x="446.0" y="71" class="m" font-size="17" fill="#F4F1EA">API token: list its latest pins via RSS,</text><text x="446.0" y="88" class="m" font-size="17" fill="#F4F1EA">download the images and see them on one…</text>
-  <circle cx="788.0" cy="72" r="22" fill="none" stroke="#38334C" stroke-width="7"/><circle cx="788.0" cy="72" r="22" fill="none" stroke="#7FA68A" stroke-width="7" stroke-dasharray="138.23 138.23" stroke-dashoffset="-0.00" transform="rotate(-90 788.0 72)"/><text x="788.0" y="77" text-anchor="middle" class="m" font-size="16" fill="#F4F1EA">100%</text>
-  <text x="446.0" y="125" class="m" font-size="16" fill="#BDB7CB">updated 3d ago</text>
+  <text x="446.0" y="22" class="m" font-size="20" fill="#F4F1EA">menos-suscripciones</text>
+  <text x="446.0" y="54" class="m" font-size="17" fill="#F4F1EA">Claude reviews what your card charges,</text><text x="446.0" y="71" class="m" font-size="17" fill="#F4F1EA">tells you what to cancel, and finds free</text><text x="446.0" y="88" class="m" font-size="17" fill="#F4F1EA">alternatives. EN/ES</text>
+  <circle cx="788.0" cy="72" r="22" fill="none" stroke="#38334C" stroke-width="7"/><circle cx="788.0" cy="72" r="22" fill="none" stroke="#7FA68A" stroke-width="7" stroke-dasharray="117.22 138.23" stroke-dashoffset="-0.00" transform="rotate(-90 788.0 72)"/><circle cx="788.0" cy="72" r="22" fill="none" stroke="#D79DB0" stroke-width="7" stroke-dasharray="15.01 138.23" stroke-dashoffset="-117.22" transform="rotate(-90 788.0 72)"/><circle cx="788.0" cy="72" r="22" fill="none" stroke="#93B4CC" stroke-width="7" stroke-dasharray="6.00 138.23" stroke-dashoffset="-132.23" transform="rotate(-90 788.0 72)"/><text x="788.0" y="77" text-anchor="middle" class="m" font-size="16" fill="#F4F1EA">85%</text>
+  <text x="446.0" y="125" class="m" font-size="16" fill="#BDB7CB">updated 4d ago</text>
   <rect x="5.0" y="165" width="406.0" height="138" fill="#37314F"/><rect x="1.0" y="161" width="404.0" height="136" fill="#1D1A2B" stroke="#14110F" stroke-width="2"/>
   <rect x="2.0" y="162" width="402.0" height="28" fill="#4B4370"/>
   <rect x="1.0" y="190" width="404.0" height="2" fill="#14110F"/>
   <text x="18.0" y="182" class="m" font-size="20" fill="#F4F1EA">mac-local-transcribe</text>
   <text x="18.0" y="214" class="m" font-size="17" fill="#F4F1EA">Free, private transcription on Apple</text><text x="18.0" y="231" class="m" font-size="17" fill="#F4F1EA">Silicon Macs with mlx-whisper: audio/video</text><text x="18.0" y="248" class="m" font-size="17" fill="#F4F1EA">to .txt + .srt, never leaves your Mac.</text>
   <circle cx="360.0" cy="232" r="22" fill="none" stroke="#38334C" stroke-width="7"/><circle cx="360.0" cy="232" r="22" fill="none" stroke="#7FA68A" stroke-width="7" stroke-dasharray="138.23 138.23" stroke-dashoffset="-0.00" transform="rotate(-90 360.0 232)"/><text x="360.0" y="237" text-anchor="middle" class="m" font-size="16" fill="#F4F1EA">100%</text>
-  <text x="18.0" y="285" class="m" font-size="16" fill="#BDB7CB">updated 3d ago</text>
+  <text x="18.0" y="285" class="m" font-size="16" fill="#BDB7CB">updated 4d ago</text>
   <rect x="433.0" y="165" width="406.0" height="138" fill="#37314F"/><rect x="429.0" y="161" width="404.0" height="136" fill="#1D1A2B" stroke="#14110F" stroke-width="2"/>
   <rect x="430.0" y="162" width="402.0" height="28" fill="#4B4370"/>
   <rect x="429.0" y="190" width="404.0" height="2" fill="#14110F"/>
   <text x="446.0" y="182" class="m" font-size="20" fill="#F4F1EA">cozy-dark-themes</text>
   <text x="446.0" y="214" class="m" font-size="17" fill="#F4F1EA">Three calm dark themes (soft gray, coffee,</text><text x="446.0" y="231" class="m" font-size="17" fill="#F4F1EA">plum) plus light and follow-the-system, as</text><text x="446.0" y="248" class="m" font-size="17" fill="#F4F1EA">plain CSS variables. Contrast-checked.</text>
   <circle cx="788.0" cy="232" r="22" fill="none" stroke="#38334C" stroke-width="7"/><circle cx="788.0" cy="232" r="22" fill="none" stroke="#7FA68A" stroke-width="7" stroke-dasharray="47.41 138.23" stroke-dashoffset="-0.00" transform="rotate(-90 788.0 232)"/><circle cx="788.0" cy="232" r="22" fill="none" stroke="#DCC583" stroke-width="7" stroke-dasharray="42.94 138.23" stroke-dashoffset="-47.41" transform="rotate(-90 788.0 232)"/><circle cx="788.0" cy="232" r="22" fill="none" stroke="#D79DB0" stroke-width="7" stroke-dasharray="36.39 138.23" stroke-dashoffset="-90.35" transform="rotate(-90 788.0 232)"/><circle cx="788.0" cy="232" r="22" fill="none" stroke="#93B4CC" stroke-width="7" stroke-dasharray="11.49 138.23" stroke-dashoffset="-126.74" transform="rotate(-90 788.0 232)"/><text x="788.0" y="237" text-anchor="middle" class="m" font-size="16" fill="#F4F1EA">34%</text>
-  <text x="446.0" y="285" class="m" font-size="16" fill="#BDB7CB">updated 3d ago</text>
+  <text x="446.0" y="285" class="m" font-size="16" fill="#BDB7CB">updated 4d ago</text>
   <rect x="5.0" y="325" width="406.0" height="138" fill="#37314F"/><rect x="1.0" y="321" width="404.0" height="136" fill="#1D1A2B" stroke="#14110F" stroke-width="2"/>
   <rect x="2.0" y="322" width="402.0" height="28" fill="#4B4370"/>
   <rect x="1.0" y="350" width="404.0" height="2" fill="#14110F"/>
   <text x="18.0" y="342" class="m" font-size="20" fill="#F4F1EA">github-profile-galaxy</text>
   <text x="18.0" y="374" class="m" font-size="17" fill="#F4F1EA">A GitHub profile README that redraws</text><text x="18.0" y="391" class="m" font-size="17" fill="#F4F1EA">itself daily: a galaxy of your repos,</text><text x="18.0" y="408" class="m" font-size="17" fill="#F4F1EA">project cards and language stats.</text>
   <circle cx="360.0" cy="392" r="22" fill="none" stroke="#38334C" stroke-width="7"/><circle cx="360.0" cy="392" r="22" fill="none" stroke="#7FA68A" stroke-width="7" stroke-dasharray="138.23 138.23" stroke-dashoffset="-0.00" transform="rotate(-90 360.0 392)"/><text x="360.0" y="397" text-anchor="middle" class="m" font-size="16" fill="#F4F1EA">100%</text>
-  <text x="18.0" y="445" class="m" font-size="16" fill="#BDB7CB">updated 3d ago</text>
+  <text x="18.0" y="445" class="m" font-size="16" fill="#BDB7CB">updated 4d ago</text>
   <rect x="433.0" y="325" width="406.0" height="138" fill="#37314F"/><rect x="429.0" y="321" width="404.0" height="136" fill="#1D1A2B" stroke="#14110F" stroke-width="2"/>
   <rect x="430.0" y="322" width="402.0" height="28" fill="#4B4370"/>
   <rect x="429.0" y="350" width="404.0" height="2" fill="#14110F"/>
   <text x="446.0" y="342" class="m" font-size="20" fill="#F4F1EA">design-template-autofill</text>
   <text x="446.0" y="374" class="m" font-size="17" fill="#F4F1EA">Fill a design template with code: a PNG</text><text x="446.0" y="391" class="m" font-size="17" fill="#F4F1EA">without text + a spreadsheet = finished</text><text x="446.0" y="408" class="m" font-size="17" fill="#F4F1EA">images and editable .pptx files. Works…</text>
   <circle cx="788.0" cy="392" r="22" fill="none" stroke="#38334C" stroke-width="7"/><circle cx="788.0" cy="392" r="22" fill="none" stroke="#7FA68A" stroke-width="7" stroke-dasharray="138.23 138.23" stroke-dashoffset="-0.00" transform="rotate(-90 788.0 392)"/><text x="788.0" y="397" text-anchor="middle" class="m" font-size="16" fill="#F4F1EA">100%</text>
-  <text x="446.0" y="445" class="m" font-size="16" fill="#BDB7CB">updated 3d ago</text>
+  <text x="446.0" y="445" class="m" font-size="16" fill="#BDB7CB">updated 4d ago</text>
 </svg>
